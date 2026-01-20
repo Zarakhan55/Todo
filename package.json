@@ -1,0 +1,16 @@
+{
+  "name": "to_do",
+  "version": "1.0.0",
+  "description": "for practice to do list",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+    },
+  "author": "zara",
+  "license": "ISC",
+  "keywords": [],
+  "dependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
